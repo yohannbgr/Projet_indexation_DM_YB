@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# Outils de migration et résultats de référence : utiles en local uniquement
+migration/
+resultats/reference/
