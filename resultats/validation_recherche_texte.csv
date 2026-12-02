@@ -1,0 +1,59 @@
+encodeur,langue,concept,univers correct,catégorie correcte,serie,requête,attribut présent
+LaBSE,allemand,sac à main,1.0,0.8,types,,
+LaBSE,français,sac à main,1.0,0.9,types,,
+LaBSE,anglais,sac à main,1.0,0.9,types,,
+LaBSE,allemand,lunettes de soleil,1.0,1.0,types,,
+LaBSE,français,lunettes de soleil,1.0,1.0,types,,
+LaBSE,anglais,lunettes de soleil,1.0,1.0,types,,
+LaBSE,allemand,parfum,1.0,,types,,
+LaBSE,français,parfum,1.0,,types,,
+LaBSE,anglais,parfum,1.0,,types,,
+LaBSE,allemand,rouge à lèvres,1.0,0.8,types,,
+LaBSE,français,rouge à lèvres,1.0,0.6,types,,
+LaBSE,anglais,rouge à lèvres,0.9,0.5,types,,
+LaBSE,allemand,montre,0.0,,types,,
+LaBSE,français,montre,0.9,,types,,
+LaBSE,anglais,montre,0.0,,types,,
+LaBSE,allemand,bague,1.0,,types,,
+LaBSE,français,bague,1.0,,types,,
+LaBSE,anglais,bague,1.0,,types,,
+LaBSE,allemand,chaussures,1.0,1.0,types,,
+LaBSE,français,chaussures,1.0,1.0,types,,
+LaBSE,anglais,chaussures,1.0,1.0,types,,
+E5 multilingue,allemand,sac à main,1.0,0.4,types,,
+E5 multilingue,français,sac à main,0.0,0.0,types,,
+E5 multilingue,anglais,sac à main,0.8,0.0,types,,
+E5 multilingue,allemand,lunettes de soleil,1.0,1.0,types,,
+E5 multilingue,français,lunettes de soleil,0.7,0.7,types,,
+E5 multilingue,anglais,lunettes de soleil,0.9,0.9,types,,
+E5 multilingue,allemand,parfum,1.0,,types,,
+E5 multilingue,français,parfum,1.0,,types,,
+E5 multilingue,anglais,parfum,1.0,,types,,
+E5 multilingue,allemand,rouge à lèvres,1.0,1.0,types,,
+E5 multilingue,français,rouge à lèvres,1.0,0.8,types,,
+E5 multilingue,anglais,rouge à lèvres,1.0,0.9,types,,
+E5 multilingue,allemand,montre,0.2,,types,,
+E5 multilingue,français,montre,0.3,,types,,
+E5 multilingue,anglais,montre,0.3,,types,,
+E5 multilingue,allemand,bague,0.9,,types,,
+E5 multilingue,français,bague,1.0,,types,,
+E5 multilingue,anglais,bague,1.0,,types,,
+E5 multilingue,allemand,chaussures,0.8,0.6,types,,
+E5 multilingue,français,chaussures,0.7,0.6,types,,
+E5 multilingue,anglais,chaussures,0.8,0.5,types,,
+LaBSE,,,,1.0,attributs,veste en tweed,0.9
+LaBSE,,,,0.9,attributs,sac en cuir de veau,0.6
+LaBSE,,,,1.0,attributs,lunettes de soleil rondes,0.4
+LaBSE,,,,,attributs,boucles d'oreilles avec des perles,0.5
+LaBSE,,,,1.0,attributs,chaussures en cuir verni,0.2
+LaBSE,,,,,attributs,bague en or blanc,1.0
+LaBSE,,,,0.6,attributs,eau de toilette pour homme,0.8
+LaBSE,,,,,attributs,bracelet en résine,0.2
+E5 multilingue,,,,1.0,attributs,veste en tweed,1.0
+E5 multilingue,,,,0.0,attributs,sac en cuir de veau,0.1
+E5 multilingue,,,,0.6,attributs,lunettes de soleil rondes,0.7
+E5 multilingue,,,,,attributs,boucles d'oreilles avec des perles,0.3
+E5 multilingue,,,,0.5,attributs,chaussures en cuir verni,0.0
+E5 multilingue,,,,,attributs,bague en or blanc,0.0
+E5 multilingue,,,,0.9,attributs,eau de toilette pour homme,0.8
+E5 multilingue,,,,,attributs,bracelet en résine,0.0

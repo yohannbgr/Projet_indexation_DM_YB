@@ -1,0 +1,2251 @@
+descripteur,variante,produit en 1re position,produit dans le top 10,P@10 catégorie
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,False,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.4
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.4
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.6
+ResNet18 fine-tuné,originale,True,True,0.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.0
+CLIP ViT-B/32,fond gris,False,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.0
+CLIP ViT-B/32,lumière et couleurs,False,True,0.6
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.3
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.3
+ResNet18 fine-tuné,basse résolution,False,True,0.6
+CLIP ViT-B/32,basse résolution,False,False,0.1
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.6
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,False,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.4
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,True,True,0.2
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.4
+CLIP ViT-B/32,originale,True,True,0.3
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,False,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.1
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,False,False,0.5
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,False,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.5
+CLIP ViT-B/32,fond gris,True,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,False,True,0.3
+ResNet18 fine-tuné,basse résolution,False,True,0.6
+CLIP ViT-B/32,basse résolution,False,True,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,False,True,0.4
+CLIP ViT-B/32,originale,True,True,0.3
+ResNet18 fine-tuné,rotation et zoom,False,True,0.4
+CLIP ViT-B/32,rotation et zoom,False,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.3
+CLIP ViT-B/32,fond gris,False,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,False,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,False,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,False,True,0.1
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,False,True,0.3
+CLIP ViT-B/32,basse résolution,False,True,0.2
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,True,True,0.2
+ResNet18 fine-tuné,originale,True,True,0.4
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,False,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,False,True,0.7
+CLIP ViT-B/32,lumière et couleurs,False,False,0.8
+ResNet18 fine-tuné,basse résolution,False,True,0.7
+CLIP ViT-B/32,basse résolution,False,False,0.7
+ResNet18 fine-tuné,originale,True,True,0.5
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,False,True,0.8
+CLIP ViT-B/32,rotation et zoom,False,False,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,False,True,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,False,False,0.2
+ResNet18 fine-tuné,basse résolution,False,True,0.4
+CLIP ViT-B/32,basse résolution,False,False,0.4
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.5
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.4
+CLIP ViT-B/32,basse résolution,True,True,0.4
+ResNet18 fine-tuné,originale,True,True,0.5
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,False,False,0.2
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,False,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,False,True,0.8
+CLIP ViT-B/32,basse résolution,False,True,0.2
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,False,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.8
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,0.1
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.5
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.5
+CLIP ViT-B/32,fond gris,False,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,False,True,0.2
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,False,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,False,False,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.3
+CLIP ViT-B/32,fond gris,False,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,False,True,0.6
+ResNet18 fine-tuné,originale,True,True,0.0
+CLIP ViT-B/32,originale,True,True,0.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.1
+CLIP ViT-B/32,rotation et zoom,True,True,0.0
+ResNet18 fine-tuné,fond gris,True,True,0.0
+CLIP ViT-B/32,fond gris,True,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.0
+ResNet18 fine-tuné,basse résolution,True,True,0.0
+CLIP ViT-B/32,basse résolution,True,True,0.0
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,False,False,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.8
+CLIP ViT-B/32,basse résolution,False,False,0.4
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,False,False,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.6
+CLIP ViT-B/32,basse résolution,False,False,0.7
+ResNet18 fine-tuné,originale,True,True,0.0
+CLIP ViT-B/32,originale,True,True,0.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.0
+ResNet18 fine-tuné,fond gris,True,True,0.0
+CLIP ViT-B/32,fond gris,True,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.0
+ResNet18 fine-tuné,basse résolution,False,True,0.0
+CLIP ViT-B/32,basse résolution,False,False,0.2
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,True,True,0.1
+CLIP ViT-B/32,basse résolution,False,True,0.3
+ResNet18 fine-tuné,originale,True,True,0.4
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,False,False,0.3
+CLIP ViT-B/32,rotation et zoom,False,True,0.4
+ResNet18 fine-tuné,fond gris,False,True,0.2
+CLIP ViT-B/32,fond gris,False,False,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,False,False,0.2
+ResNet18 fine-tuné,basse résolution,False,True,0.3
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.2
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.2
+CLIP ViT-B/32,fond gris,False,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,False,True,0.1
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.6
+CLIP ViT-B/32,basse résolution,False,True,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,True,True,0.7
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.3
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,False,False,0.6
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.2
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.1
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.1
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.1
+CLIP ViT-B/32,basse résolution,True,True,0.4
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.6
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.2
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.2
+CLIP ViT-B/32,fond gris,False,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.1
+CLIP ViT-B/32,basse résolution,False,True,0.2
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.3
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,False,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.3
+ResNet18 fine-tuné,basse résolution,True,True,0.6
+CLIP ViT-B/32,basse résolution,False,False,0.2
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,False,True,0.0
+CLIP ViT-B/32,basse résolution,True,True,0.4
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,False,False,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,False,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.2
+CLIP ViT-B/32,fond gris,True,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,False,True,0.0
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,False,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,False,False,0.9
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,0.4
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,False,True,0.3
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,False,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.6
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,False,True,0.0
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,False,False,0.5
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,True,True,0.3
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,False,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,False,False,0.6
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,False,True,0.7
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.5
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.8
+CLIP ViT-B/32,basse résolution,False,True,0.1
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.2
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.2
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,True,True,0.4
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,False,0.7
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,False,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,False,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.8
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.3
+ResNet18 fine-tuné,rotation et zoom,True,True,0.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,False,True,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.1
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.8
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,False,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,False,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,0.7
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,False,True,0.7
+CLIP ViT-B/32,fond gris,False,False,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,False,False,0.1
+ResNet18 fine-tuné,basse résolution,False,False,0.6
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.7
+ResNet18 fine-tuné,originale,True,True,0.4
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.5
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,False,True,0.2
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,False,True,0.8
+CLIP ViT-B/32,basse résolution,False,True,0.6
+ResNet18 fine-tuné,originale,False,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.0
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.1
+ResNet18 fine-tuné,basse résolution,True,True,0.0
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.3
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,False,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.6
+CLIP ViT-B/32,basse résolution,False,True,0.5
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,False,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.5
+CLIP ViT-B/32,basse résolution,False,False,0.6
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,False,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,False,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.5
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,False,False,0.3
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,False,False,0.7
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.2
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.3
+CLIP ViT-B/32,fond gris,True,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.0
+CLIP ViT-B/32,basse résolution,True,True,0.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.6
+ResNet18 fine-tuné,rotation et zoom,True,True,0.7
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,True,True,0.4
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,False,False,0.9
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.3
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,False,True,0.3
+CLIP ViT-B/32,basse résolution,False,False,0.2
+ResNet18 fine-tuné,originale,True,True,0.4
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.3
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,False,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,False,True,0.2
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,0.1
+ResNet18 fine-tuné,rotation et zoom,True,True,0.1
+CLIP ViT-B/32,rotation et zoom,True,True,0.0
+ResNet18 fine-tuné,fond gris,False,True,0.1
+CLIP ViT-B/32,fond gris,False,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.1
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.1
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.3
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,0.0
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,False,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,False,False,0.4
+CLIP ViT-B/32,basse résolution,False,False,0.1
+ResNet18 fine-tuné,originale,True,True,0.5
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.5
+CLIP ViT-B/32,rotation et zoom,False,True,0.2
+ResNet18 fine-tuné,fond gris,False,True,0.5
+CLIP ViT-B/32,fond gris,True,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,False,True,0.2
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,False,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.3
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,False,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,False,False,0.6
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.8
+CLIP ViT-B/32,basse résolution,True,True,0.2
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.7
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.6
+CLIP ViT-B/32,basse résolution,True,True,0.3
+ResNet18 fine-tuné,originale,False,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.2
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.3
+ResNet18 fine-tuné,basse résolution,True,True,0.8
+CLIP ViT-B/32,basse résolution,False,True,0.3
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,False,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.9
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,False,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.1
+ResNet18 fine-tuné,rotation et zoom,False,True,0.5
+CLIP ViT-B/32,rotation et zoom,False,False,0.0
+ResNet18 fine-tuné,fond gris,True,True,0.5
+CLIP ViT-B/32,fond gris,True,True,0.1
+ResNet18 fine-tuné,lumière et couleurs,False,True,0.6
+CLIP ViT-B/32,lumière et couleurs,True,True,0.1
+ResNet18 fine-tuné,basse résolution,False,True,0.5
+CLIP ViT-B/32,basse résolution,True,True,0.1
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.7
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.3
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.7
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,True,True,0.7
+ResNet18 fine-tuné,originale,True,True,0.3
+CLIP ViT-B/32,originale,True,True,0.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.3
+CLIP ViT-B/32,rotation et zoom,True,True,0.0
+ResNet18 fine-tuné,fond gris,True,True,0.1
+CLIP ViT-B/32,fond gris,True,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.1
+CLIP ViT-B/32,lumière et couleurs,True,True,0.0
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,True,True,0.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,False,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.6
+CLIP ViT-B/32,basse résolution,False,True,0.1
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.9
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.1
+ResNet18 fine-tuné,rotation et zoom,True,True,0.2
+CLIP ViT-B/32,rotation et zoom,True,True,0.1
+ResNet18 fine-tuné,fond gris,True,True,0.0
+CLIP ViT-B/32,fond gris,False,True,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.1
+ResNet18 fine-tuné,basse résolution,True,True,0.0
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.4
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.6
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,False,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,0.6
+CLIP ViT-B/32,basse résolution,True,True,0.7
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,False,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,False,True,0.6
+CLIP ViT-B/32,fond gris,False,False,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,False,False,0.2
+ResNet18 fine-tuné,basse résolution,False,True,0.7
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.8
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.1
+CLIP ViT-B/32,rotation et zoom,True,True,0.1
+ResNet18 fine-tuné,fond gris,True,True,0.1
+CLIP ViT-B/32,fond gris,False,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.1
+ResNet18 fine-tuné,basse résolution,True,True,0.0
+CLIP ViT-B/32,basse résolution,False,False,0.2
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.8
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,0.3
+ResNet18 fine-tuné,rotation et zoom,True,True,0.1
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.1
+CLIP ViT-B/32,fond gris,True,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.3
+ResNet18 fine-tuné,basse résolution,True,True,0.1
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.5
+ResNet18 fine-tuné,originale,True,True,0.0
+CLIP ViT-B/32,originale,True,True,0.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.0
+ResNet18 fine-tuné,fond gris,True,True,0.0
+CLIP ViT-B/32,fond gris,True,True,0.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.0
+ResNet18 fine-tuné,basse résolution,True,True,0.1
+CLIP ViT-B/32,basse résolution,True,True,0.1
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.8
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.5
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,True,True,0.4
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,False,True,0.0
+CLIP ViT-B/32,fond gris,False,True,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.2
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,False,False,0.0
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.3
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.2
+CLIP ViT-B/32,fond gris,True,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.3
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,False,True,0.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,False,True,0.9
+CLIP ViT-B/32,rotation et zoom,False,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,False,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,False,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.7
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,False,True,0.1
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,False,0.8
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.5
+CLIP ViT-B/32,fond gris,True,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,False,True,0.8
+CLIP ViT-B/32,basse résolution,False,False,0.8
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,0.1
+ResNet18 fine-tuné,rotation et zoom,True,True,0.1
+CLIP ViT-B/32,rotation et zoom,False,True,0.2
+ResNet18 fine-tuné,fond gris,False,True,0.1
+CLIP ViT-B/32,fond gris,False,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.1
+CLIP ViT-B/32,lumière et couleurs,True,True,0.1
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,False,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.8
+ResNet18 fine-tuné,rotation et zoom,False,True,0.7
+CLIP ViT-B/32,rotation et zoom,False,True,0.7
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.8
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,False,1.0
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,False,False,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.5
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,False,False,0.2
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.7
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.6
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.4
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,0.6
+ResNet18 fine-tuné,fond gris,False,True,0.7
+CLIP ViT-B/32,fond gris,False,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,0.6
+CLIP ViT-B/32,basse résolution,False,True,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,False,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,False,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,0.0
+CLIP ViT-B/32,fond gris,False,False,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.6
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,False,True,0.9
+CLIP ViT-B/32,rotation et zoom,False,True,0.5
+ResNet18 fine-tuné,fond gris,False,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,False,True,0.6
+CLIP ViT-B/32,basse résolution,False,False,0.2
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,False,True,0.3
+ResNet18 fine-tuné,rotation et zoom,False,True,0.2
+CLIP ViT-B/32,rotation et zoom,False,True,0.2
+ResNet18 fine-tuné,fond gris,False,True,0.2
+CLIP ViT-B/32,fond gris,False,False,0.1
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.3
+CLIP ViT-B/32,lumière et couleurs,False,False,0.1
+ResNet18 fine-tuné,basse résolution,True,True,0.2
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,False,True,0.9
+ResNet18 fine-tuné,fond gris,False,True,0.9
+CLIP ViT-B/32,fond gris,False,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,False,True,0.6
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.8
+CLIP ViT-B/32,rotation et zoom,False,True,0.5
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,False,False,0.6
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.6
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,False,False,0.6
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,0.8
+CLIP ViT-B/32,fond gris,False,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,False,True,0.8
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.8
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.3
+ResNet18 fine-tuné,basse résolution,False,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.8
+ResNet18 fine-tuné,originale,True,True,0.1
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.2
+CLIP ViT-B/32,rotation et zoom,True,True,0.4
+ResNet18 fine-tuné,fond gris,True,True,0.2
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.1
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.3
+CLIP ViT-B/32,basse résolution,False,True,0.7
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,False,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,0.8
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.3
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.2
+CLIP ViT-B/32,originale,True,True,0.5
+ResNet18 fine-tuné,rotation et zoom,True,True,0.1
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,False,True,0.2
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,False,True,0.2
+CLIP ViT-B/32,lumière et couleurs,False,True,0.8
+ResNet18 fine-tuné,basse résolution,False,False,0.5
+CLIP ViT-B/32,basse résolution,False,True,0.7
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.7
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.6
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.5
+CLIP ViT-B/32,lumière et couleurs,True,True,0.3
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,True,True,0.3
+ResNet18 fine-tuné,originale,True,True,0.6
+CLIP ViT-B/32,originale,True,True,0.2
+ResNet18 fine-tuné,rotation et zoom,False,True,0.5
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,False,True,0.2
+CLIP ViT-B/32,fond gris,True,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,False,True,0.4
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,False,True,0.6
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,False,True,1.0
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,False,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,1.0
+ResNet18 fine-tuné,basse résolution,False,False,1.0
+CLIP ViT-B/32,basse résolution,False,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,True,True,0.7
+CLIP ViT-B/32,rotation et zoom,True,True,0.1
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.5
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.6
+CLIP ViT-B/32,lumière et couleurs,True,True,0.4
+ResNet18 fine-tuné,basse résolution,True,True,0.9
+CLIP ViT-B/32,basse résolution,True,True,0.2
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.7
+ResNet18 fine-tuné,lumière et couleurs,False,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,0.9
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.9
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,0.8
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,False,True,0.9
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.9
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,False,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,0.9
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.7
+ResNet18 fine-tuné,rotation et zoom,True,True,0.9
+CLIP ViT-B/32,rotation et zoom,True,True,0.7
+ResNet18 fine-tuné,fond gris,False,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.3
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.5
+ResNet18 fine-tuné,basse résolution,True,True,0.7
+CLIP ViT-B/32,basse résolution,False,True,0.4
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,False,True,0.2
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,False,0.7
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,True,0.4
+ResNet18 fine-tuné,originale,True,True,1.0
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,1.0
+CLIP ViT-B/32,fond gris,True,True,1.0
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,True,True,1.0
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,True,True,1.0
+ResNet18 fine-tuné,originale,True,True,0.9
+CLIP ViT-B/32,originale,True,True,0.0
+ResNet18 fine-tuné,rotation et zoom,True,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.2
+ResNet18 fine-tuné,fond gris,True,True,0.9
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,1.0
+CLIP ViT-B/32,lumière et couleurs,False,True,0.7
+ResNet18 fine-tuné,basse résolution,True,True,1.0
+CLIP ViT-B/32,basse résolution,False,False,0.7
+ResNet18 fine-tuné,originale,True,True,0.8
+CLIP ViT-B/32,originale,True,True,0.4
+ResNet18 fine-tuné,rotation et zoom,False,True,1.0
+CLIP ViT-B/32,rotation et zoom,True,True,0.3
+ResNet18 fine-tuné,fond gris,True,True,0.7
+CLIP ViT-B/32,fond gris,True,True,0.4
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.7
+CLIP ViT-B/32,lumière et couleurs,True,True,0.2
+ResNet18 fine-tuné,basse résolution,True,True,0.4
+CLIP ViT-B/32,basse résolution,True,True,0.7
+ResNet18 fine-tuné,originale,True,True,0.5
+CLIP ViT-B/32,originale,True,True,1.0
+ResNet18 fine-tuné,rotation et zoom,True,True,0.6
+CLIP ViT-B/32,rotation et zoom,True,True,1.0
+ResNet18 fine-tuné,fond gris,True,True,0.4
+CLIP ViT-B/32,fond gris,True,True,0.9
+ResNet18 fine-tuné,lumière et couleurs,True,True,0.8
+CLIP ViT-B/32,lumière et couleurs,True,True,0.9
+ResNet18 fine-tuné,basse résolution,True,True,0.5
+CLIP ViT-B/32,basse résolution,False,False,0.0

@@ -8,3 +8,4 @@ venv/
 # Outils de migration et résultats de référence : utiles en local uniquement
 migration/
 resultats/reference/
+modeles/fasttext_catalogue.model*
