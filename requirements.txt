@@ -8,7 +8,7 @@ seaborn
 tqdm
 requests
 pillow
-opencv-python
+opencv-python<5
 torch
 torchvision
 transformers

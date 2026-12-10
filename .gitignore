@@ -9,3 +9,5 @@ venv/
 migration/
 resultats/reference/
 modeles/fasttext_catalogue.model*
+/images/
+/images_224/
