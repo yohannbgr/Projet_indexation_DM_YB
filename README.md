@@ -1,4 +1,4 @@
-# Système de recommandation multimodal — catalogue Chanel
+# Système de recommandation multimodal sur un catalogue Chanel
 
 Projet du cours **Indexation de données massives** (Master 2 Big Data, Université Paris 8).
 Auteur : Yohann Bogaert.
